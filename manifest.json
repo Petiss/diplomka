@@ -1,0 +1,12 @@
+{
+  "name": "Diplomka: AR Ostrov",
+  "short_name": "AR Ostrov",
+  "description": "Pracovní prostor k diplomové práci o AR modelu Ostrovského kláštera",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f4a43",
+  "lang": "cs",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
